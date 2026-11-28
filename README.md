@@ -12,7 +12,7 @@ With 2520 claims that have been curated from Politifact, a prominent fact-checki
 | 'author' | who posted the statement or where it originated |
 | 'date_stated' | date where the statement was made |
 | 'source' | where the statement was made |
-| 'label' | the truth score given by Politifact (see below for details) | 
+| 'label' | the truth score given by Politifact under their truth-o-meter scoring system (see below for details) | 
 | 'fact_checker' | who did the fact-checking | 
 | 'article_url' | the link to the original statement |
 
@@ -29,9 +29,9 @@ Data is a percentage of respondents for every number on the scale of 0-10, with 
 - Renamed 'barely-true' to 'mostly-false' as it was a barely used label
 - Removed 'full-flop' and 'half-flip' as it measures change in position, not accuracy of statement
 - Changed the format of the date column into ISO 8601 (YYYY-MM-DD)
-- Recoded the fact-o-meter data into numbers represented as such:
+- Recoded the truth-o-meter data into numbers represented as such:
 
-| Fact-o-meter | Score|
+| Truth-o-meter | Score|
 |--------------|------|
 | true         | 6    |
 | mostly-true  | 5    |
