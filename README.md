@@ -6,12 +6,21 @@ How does the relationship between political misinformation and life satisfaction
 ### Politifact Dataset: 
 With 2520 claims that have been curated from Politifact, a prominent fact-checking organisation in the United States.
 
-| Variable | 
-| claim made  |
+| Variable | Explanation |
+|----------|-------------|
+| 'statement'| the statement to be fact-checked |
+| 'author' | who posted the statement or where it originated |
+| 'date_stated' | date where the statement was made |
+| 'source' | where the statement was made |
+| 'label' | the truth score given by Politifact (see below for details) | 
+| 'fact_checker' | who did the fact-checking | 
+| 'article_url' | the link to the original statement |
 
 ### YouGov Poll: 
 Life satisfaction poll from 2020 to 2026, split by age bracket, ethnicity, education and gender. 
+
 Question asked: Overall, how satisfied are you with your life nowadays? To be answered on a scale of 0-10, where 0 is not at all and 10 is completely. 
+
 Data is a percentage of respondents for every number on the scale of 0-10, with information about the number of respondents for the month below. 
 
 ## 3. Dataset Cleaning
@@ -44,3 +53,32 @@ Data is a percentage of respondents for every number on the scale of 0-10, with 
 
 ### Merging the datasets
 - Datasets were (inner) joined on month to obtain a table of the percentage of false claims and average life satisfaction for that demographic
+
+# 4. Data Visualisation
+Scatterplots were used to look at the relationship between life satisfaction and percentage of false claims across demographics.
+
+## Gender
+
+<img width="494" height="435" alt="image" src="https://github.com/user-attachments/assets/ba71405b-5456-45ca-93bb-24f62efd6403" />
+
+<img width="502" height="435" alt="image" src="https://github.com/user-attachments/assets/43b70d55-6bc7-4aff-8e9f-50f4c9348746" />
+
+## Education
+
+<img width="1190" height="990" alt="image" src="https://github.com/user-attachments/assets/8d0b9f50-198a-42d1-a7f4-a08123716485" />
+
+<img width="494" height="435" alt="image" src="https://github.com/user-attachments/assets/8a352c3d-4552-4b7b-8c59-8ff9e40053d5" />
+
+<img width="494" height="435" alt="image" src="https://github.com/user-attachments/assets/6c8a33cd-e693-45a1-9d9d-a1e996d5f6e6" />
+
+## Ethnicity
+
+<img width="1189" height="990" alt="image" src="https://github.com/user-attachments/assets/0396f298-3a66-4988-a528-03efc5535e60" />
+
+<img width="1189" height="990" alt="image" src="https://github.com/user-attachments/assets/32d5c92d-4f03-4c8c-bb40-62f94926dce0" />
+
+## Percentage of False-related (score 1-3) claims over all claims
+
+<img width="630" height="470" alt="image" src="https://github.com/user-attachments/assets/749bf159-5225-4296-a6cf-fdc9d4c925dd" />
+
+# 5. Building the Model
