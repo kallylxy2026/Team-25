@@ -51,8 +51,17 @@ Data is a percentage of respondents for every number on the scale of 0-10, with 
   - Education: No high school, high school grad, some college, 2 years (of college), 4 years (of college), post grad
   - Ethnicity: White, Black, Hispanic, Asian, Native American, Middle Eastern, 2 or more ethnicities, Other
 
+### The key issues with our data
+1. Too few respondents
+2. Only had access to aggregated data, thus unable to match the different characteristics to one single person and build a profile on which to analyse. 
+
 ### Merging the datasets
 - Datasets were (inner) joined on month to obtain a table of the percentage of false claims and average life satisfaction for that demographic
+
+### Focusing on Education 
+Exported all merged datasets relating to education as excel sheets, then combined them into one sheet based on the level of education. 
+
+Added a category column to filter the data based on education level in order to get more data points. Pre-merge, the number of data points was 30+, post-merge it was 181.  
 
 # 4. Data Visualisation
 Scatterplots were used to look at the relationship between life satisfaction and percentage of false claims across demographics.
@@ -77,8 +86,16 @@ Scatterplots were used to look at the relationship between life satisfaction and
 
 <img width="1189" height="990" alt="image" src="https://github.com/user-attachments/assets/32d5c92d-4f03-4c8c-bb40-62f94926dce0" />
 
-## Percentage of False-related (score 1-3) claims over all claims
+## Percentage of False-rated (score 1-3) claims over all claims
 
 <img width="630" height="470" alt="image" src="https://github.com/user-attachments/assets/749bf159-5225-4296-a6cf-fdc9d4c925dd" />
+
+## Focusing on education 
+
+<img width="494" height="435" alt="image" src="https://github.com/user-attachments/assets/2195be49-7506-48e4-a5e8-c12dade630f4" />
+
+After merging the datasets based on education level, we tried to see if the greater number of data points would reveal a stronger correlation or relationship between false-rated claims and life satisfaction. 
+
+There is a gap between the 75-85% false-rated claims due to the distribution of false-rated claims as seen on the graph directly above this. 
 
 # 5. Building the Model
