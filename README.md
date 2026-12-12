@@ -99,3 +99,6 @@ After merging the datasets based on education level, we tried to see if the grea
 There is a gap between the 75-85% false-rated claims due to the distribution of false-rated claims as seen on the graph directly above this. 
 
 # 5. Building the Model
+
+# 6. AI Use Statement
+AI used for draft code, debugging and error explanation. All AI generated code was explained, reviewed and modified to fit project purposes.
