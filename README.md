@@ -17,11 +17,18 @@ With 2520 claims that have been curated from Politifact, a prominent fact-checki
 | 'article_url' | the link to the original statement |
 
 ### YouGov Poll: 
-Life satisfaction poll from 2020 to 2026, split by age bracket, ethnicity, education and gender. 
+A weekly annonymous Life satisfaction poll  from 2020 to 2026, split by age bracket, ethnicity, education and gender. 
 
 Question asked: Overall, how satisfied are you with your life nowadays? To be answered on a scale of 0-10, where 0 is not at all and 10 is completely. 
 
 Data is a percentage of respondents for every number on the scale of 0-10, with information about the number of respondents for the month below. 
+
+| Variable | Explanation |
+|----------|-------------|
+| 'Overall, how satisfied are you with your life nowadays?'| Allows the subject to answer on a scale of 0 to 10, where 0 is “not at all” and 10 is “completely”. |
+| 'date' | Every week from 2020-11-26 to 2026-11-18 |
+| 'Unweighted base' | Actual number of respondents |
+
 
 ## 3. Dataset Cleaning
 ### Politifact Dataset
@@ -53,12 +60,18 @@ Data is a percentage of respondents for every number on the scale of 0-10, with 
 
 ### The key issues with our data
 1. Too few respondents
-2. Only had access to aggregated data, thus unable to match the different characteristics to one single person and build a profile on which to analyse. 
+2. Only had access to aggregated data, thus unable to match the different characteristics to one single person and build a profile on which to analyse.
+-> Analysis must be done within one characteristic to avoid double counting
+3. Claims sent to be fact-checked tend to already be dubious, creating bias
+4. Distribution of false-rated claims are concentrated in the upper quartile
+5. Polling data is very subjective and can vary between individuals
 
 ### Merging the datasets
 - Datasets were (inner) joined on month to obtain a table of the percentage of false claims and average life satisfaction for that demographic
 
 ### Focusing on Education 
+Chose education as it had the second most number of categories and a large number of respondents per category
+
 Exported all merged datasets relating to education as excel sheets, then combined them into one sheet based on the level of education. 
 
 Added a category column to filter the data based on education level in order to get more data points. Pre-merge, the number of data points was 30+, post-merge it was 181.  
@@ -99,6 +112,19 @@ After merging the datasets based on education level, we tried to see if the grea
 There is a gap between the 75-85% false-rated claims due to the distribution of false-rated claims as seen on the graph directly above this. 
 
 # 5. Building the Model
+- using scikit-learn
+- tested both random forest and linear regression model
+- linear regression had a lower error relative to a dumb model that always guesses the median
 
-# 6. AI Use Statement
+# 6. Conclusions
+1. Guessing life satisfaction based on education alone results in an average error of about 0.0184 points
+2. When misinformation is added to the model, the error improves by only 0.002 points
+3. We can’t say that there is a significant link between misinformation and life satisfaction
+
+The major influence on life satisfaction based on our analysis is education
+
+The average difference of life satisfaction between postgrads and people without a high school diploma is 1.35 points
+
+
+# 7. AI Use Statement
 AI used for draft code, debugging and error explanation. All AI generated code was explained, reviewed and modified to fit project purposes.
