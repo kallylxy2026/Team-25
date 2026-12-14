@@ -117,8 +117,8 @@ There is a gap between the 75-85% false-rated claims due to the distribution of 
 - linear regression had a lower error relative to a dumb model that always guesses the median
 
 # 6. Conclusions
-1. Guessing life satisfaction based on education alone results in an average error of about 0.0184 points
-2. When misinformation is added to the model, the error improves by only 0.002 points
+1. Guessing life satisfaction based on education alone results in an average error of about 0.0205 points
+2. When misinformation is added to the model, the error decreases by only 0.002 points
 3. We can’t say that there is a significant link between misinformation and life satisfaction
 
 The major influence on life satisfaction based on our analysis is education
